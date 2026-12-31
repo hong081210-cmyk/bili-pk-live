@@ -1,6 +1,6 @@
 {
   "baseline_captured_at": "2026-12-31 21:10:36",
-  "update_time": "2026-12-31 21:30:35",
+  "update_time": "2026-12-31 21:31:35",
   "teams": {
     "zhi_enhan": {
       "name": "智恩涵",
@@ -49,8 +49,8 @@
       "color": "#10B981",
       "media_id": 4887426339,
       "baseline_count": 3,
-      "avg_delta_view": 4.33,
-      "total_delta_view": 13,
+      "avg_delta_view": 4.67,
+      "total_delta_view": 14,
       "videos": [
         {
           "bvid": "BV1tBhN66EGn",
@@ -64,8 +64,8 @@
           "bvid": "BV1JTbF6zECA",
           "title": "赵俊羽传奇三机位直拍",
           "initial_view": 186802,
-          "current_view": 186808,
-          "delta_view": 6,
+          "current_view": 186809,
+          "delta_view": 7,
           "is_new_in_fav": false
         },
         {
