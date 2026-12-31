@@ -1,14 +1,14 @@
 {
   "baseline_captured_at": "2026-12-31 23:59:11",
-  "update_time": "2027-01-01 05:19:23",
+  "update_time": "2027-01-01 05:20:24",
   "teams": {
     "zhi_enhan": {
       "name": "智恩涵",
       "color": "#E53935",
       "media_id": 4866929609,
       "baseline_count": 4,
-      "avg_delta_view": 823.75,
-      "total_delta_view": 3295,
+      "avg_delta_view": 826.25,
+      "total_delta_view": 3305,
       "videos": [
         {
           "bvid": "BV1k58v6yETP",
@@ -22,24 +22,24 @@
           "bvid": "BV17N8i66E4z",
           "title": "【智恩涵4K直拍丨《刺》】-TF五代「无烬少年」见面会-0823",
           "initial_view": 17371,
-          "current_view": 18173,
-          "delta_view": 802,
+          "current_view": 18177,
+          "delta_view": 806,
           "is_new_in_fav": false
         },
         {
           "bvid": "BV1Bt8U6VEhH",
           "title": "【智恩涵4K直拍丨《Love Is Dangerous 》】·TF五代「无烬少年」见面会·8.22",
           "initial_view": 16742,
-          "current_view": 17554,
-          "delta_view": 812,
+          "current_view": 17558,
+          "delta_view": 816,
           "is_new_in_fav": false
         },
         {
           "bvid": "BV1nP8S6UEGP",
           "title": "【智恩涵4K直拍丨《日不落》】-8.22·TF五代「无烬少年」见面会",
           "initial_view": 26276,
-          "current_view": 27096,
-          "delta_view": 820,
+          "current_view": 27098,
+          "delta_view": 822,
           "is_new_in_fav": false
         }
       ]
@@ -49,8 +49,8 @@
       "color": "#10B981",
       "media_id": 4887426339,
       "baseline_count": 3,
-      "avg_delta_view": 541.67,
-      "total_delta_view": 1625,
+      "avg_delta_view": 543.0,
+      "total_delta_view": 1629,
       "videos": [
         {
           "bvid": "BV1tBhN66EGn",
@@ -72,8 +72,8 @@
           "bvid": "BV1Lm8p6eEcz",
           "title": "赵俊羽Rolling in the Deep 六级位精剪",
           "initial_view": 210865,
-          "current_view": 211561,
-          "delta_view": 696,
+          "current_view": 211565,
+          "delta_view": 700,
           "is_new_in_fav": false
         }
       ]
