@@ -1,14 +1,14 @@
 {
   "baseline_captured_at": "2026-12-31 23:01:16",
-  "update_time": "2027-01-01 00:03:02",
+  "update_time": "2027-01-01 00:03:29",
   "teams": {
     "zhi_enhan": {
       "name": "智恩涵",
       "color": "#E53935",
       "media_id": 4866929609,
       "baseline_count": 4,
-      "avg_delta_view": 29.75,
-      "total_delta_view": 119,
+      "avg_delta_view": 30.5,
+      "total_delta_view": 122,
       "videos": [
         {
           "bvid": "BV1k58v6yETP",
@@ -22,8 +22,8 @@
           "bvid": "BV17N8i66E4z",
           "title": "【智恩涵4K直拍丨《刺》】-TF五代「无烬少年」见面会-0823",
           "initial_view": 17346,
-          "current_view": 17372,
-          "delta_view": 26,
+          "current_view": 17375,
+          "delta_view": 29,
           "is_new_in_fav": false
         },
         {
