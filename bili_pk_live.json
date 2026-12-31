@@ -1,21 +1,21 @@
 {
   "baseline_captured_at": "2026-12-31 18:07:48",
-  "update_time": "2026-12-31 18:24:04",
+  "update_time": "2026-12-31 18:25:05",
   "teams": {
     "zhi_enhan": {
       "name": "智恩涵",
       "color": "#E53935",
       "media_id": 4866929609,
       "baseline_count": 6,
-      "avg_delta_view": 3.0,
-      "total_delta_view": 18,
+      "avg_delta_view": 3.33,
+      "total_delta_view": 20,
       "videos": [
         {
           "bvid": "BV1xT2kzhEsa",
           "title": "跨年bfl总和视频",
           "initial_view": 59,
-          "current_view": 62,
-          "delta_view": 3,
+          "current_view": 63,
+          "delta_view": 4,
           "is_new_in_fav": false
         },
         {
@@ -54,8 +54,8 @@
           "bvid": "BV1nP8S6UEGP",
           "title": "【智恩涵4K直拍丨《日不落》】-8.22·TF五代「无烬少年」见面会",
           "initial_view": 26133,
-          "current_view": 26137,
-          "delta_view": 4,
+          "current_view": 26138,
+          "delta_view": 5,
           "is_new_in_fav": false
         }
       ]
@@ -65,8 +65,8 @@
       "color": "#10B981",
       "media_id": 4887426339,
       "baseline_count": 3,
-      "avg_delta_view": 3.0,
-      "total_delta_view": 9,
+      "avg_delta_view": 3.33,
+      "total_delta_view": 10,
       "videos": [
         {
           "bvid": "BV1tBhN66EGn",
@@ -88,8 +88,8 @@
           "bvid": "BV1Lm8p6eEcz",
           "title": "赵俊羽Rolling in the Deep 六级位精剪",
           "initial_view": 210743,
-          "current_view": 210748,
-          "delta_view": 5,
+          "current_view": 210749,
+          "delta_view": 6,
           "is_new_in_fav": false
         }
       ]
