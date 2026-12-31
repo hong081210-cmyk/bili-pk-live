@@ -1,14 +1,14 @@
 {
   "baseline_captured_at": "2026-12-31 23:59:11",
-  "update_time": "2027-01-01 04:38:15",
+  "update_time": "2027-01-01 04:39:15",
   "teams": {
     "zhi_enhan": {
       "name": "智恩涵",
       "color": "#E53935",
       "media_id": 4866929609,
       "baseline_count": 4,
-      "avg_delta_view": 717.25,
-      "total_delta_view": 2869,
+      "avg_delta_view": 719.0,
+      "total_delta_view": 2876,
       "videos": [
         {
           "bvid": "BV1k58v6yETP",
@@ -22,16 +22,16 @@
           "bvid": "BV17N8i66E4z",
           "title": "【智恩涵4K直拍丨《刺》】-TF五代「无烬少年」见面会-0823",
           "initial_view": 17371,
-          "current_view": 18065,
-          "delta_view": 694,
+          "current_view": 18069,
+          "delta_view": 698,
           "is_new_in_fav": false
         },
         {
           "bvid": "BV1Bt8U6VEhH",
           "title": "【智恩涵4K直拍丨《Love Is Dangerous 》】·TF五代「无烬少年」见面会·8.22",
           "initial_view": 16742,
-          "current_view": 17448,
-          "delta_view": 706,
+          "current_view": 17451,
+          "delta_view": 709,
           "is_new_in_fav": false
         },
         {
@@ -49,15 +49,15 @@
       "color": "#10B981",
       "media_id": 4887426339,
       "baseline_count": 3,
-      "avg_delta_view": 464.0,
-      "total_delta_view": 1392,
+      "avg_delta_view": 467.0,
+      "total_delta_view": 1401,
       "videos": [
         {
           "bvid": "BV1tBhN66EGn",
           "title": "260822赵俊羽-像我一样 直拍",
           "initial_view": 3270,
-          "current_view": 3974,
-          "delta_view": 704,
+          "current_view": 3980,
+          "delta_view": 710,
           "is_new_in_fav": false
         },
         {
@@ -72,8 +72,8 @@
           "bvid": "BV1Lm8p6eEcz",
           "title": "赵俊羽Rolling in the Deep 六级位精剪",
           "initial_view": 210865,
-          "current_view": 211461,
-          "delta_view": 596,
+          "current_view": 211464,
+          "delta_view": 599,
           "is_new_in_fav": false
         }
       ]
