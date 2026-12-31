@@ -1,14 +1,14 @@
 {
   "baseline_captured_at": "2026-12-31 23:59:11",
-  "update_time": "2027-01-01 02:33:48",
+  "update_time": "2027-01-01 02:34:48",
   "teams": {
     "zhi_enhan": {
       "name": "智恩涵",
       "color": "#E53935",
       "media_id": 4866929609,
       "baseline_count": 4,
-      "avg_delta_view": 363.25,
-      "total_delta_view": 1453,
+      "avg_delta_view": 367.0,
+      "total_delta_view": 1468,
       "videos": [
         {
           "bvid": "BV1k58v6yETP",
@@ -22,24 +22,24 @@
           "bvid": "BV17N8i66E4z",
           "title": "【智恩涵4K直拍丨《刺》】-TF五代「无烬少年」见面会-0823",
           "initial_view": 17371,
-          "current_view": 17723,
-          "delta_view": 352,
+          "current_view": 17727,
+          "delta_view": 356,
           "is_new_in_fav": false
         },
         {
           "bvid": "BV1Bt8U6VEhH",
           "title": "【智恩涵4K直拍丨《Love Is Dangerous 》】·TF五代「无烬少年」见面会·8.22",
           "initial_view": 16742,
-          "current_view": 17090,
-          "delta_view": 348,
+          "current_view": 17098,
+          "delta_view": 356,
           "is_new_in_fav": false
         },
         {
           "bvid": "BV1nP8S6UEGP",
           "title": "【智恩涵4K直拍丨《日不落》】-8.22·TF五代「无烬少年」见面会",
           "initial_view": 26276,
-          "current_view": 26642,
-          "delta_view": 366,
+          "current_view": 26645,
+          "delta_view": 369,
           "is_new_in_fav": false
         }
       ]
@@ -49,15 +49,15 @@
       "color": "#10B981",
       "media_id": 4887426339,
       "baseline_count": 3,
-      "avg_delta_view": 227.0,
-      "total_delta_view": 681,
+      "avg_delta_view": 230.0,
+      "total_delta_view": 690,
       "videos": [
         {
           "bvid": "BV1tBhN66EGn",
           "title": "260822赵俊羽-像我一样 直拍",
           "initial_view": 3270,
-          "current_view": 3607,
-          "delta_view": 337,
+          "current_view": 3613,
+          "delta_view": 343,
           "is_new_in_fav": false
         },
         {
@@ -72,8 +72,8 @@
           "bvid": "BV1Lm8p6eEcz",
           "title": "赵俊羽Rolling in the Deep 六级位精剪",
           "initial_view": 210865,
-          "current_view": 211161,
-          "delta_view": 296,
+          "current_view": 211164,
+          "delta_view": 299,
           "is_new_in_fav": false
         }
       ]
