@@ -1,29 +1,29 @@
 {
   "baseline_captured_at": "2026-12-31 23:59:11",
-  "update_time": "2027-01-01 02:41:50",
+  "update_time": "2027-01-01 02:42:50",
   "teams": {
     "zhi_enhan": {
       "name": "智恩涵",
       "color": "#E53935",
       "media_id": 4866929609,
       "baseline_count": 4,
-      "avg_delta_view": 389.0,
-      "total_delta_view": 1556,
+      "avg_delta_view": 391.5,
+      "total_delta_view": 1566,
       "videos": [
         {
           "bvid": "BV1k58v6yETP",
           "title": "【智恩涵4K直拍丨《不怕不怕》】-TF五代「无烬少年」见面会",
           "initial_view": 20939,
-          "current_view": 21352,
-          "delta_view": 413,
+          "current_view": 21355,
+          "delta_view": 416,
           "is_new_in_fav": false
         },
         {
           "bvid": "BV17N8i66E4z",
           "title": "【智恩涵4K直拍丨《刺》】-TF五代「无烬少年」见面会-0823",
           "initial_view": 17371,
-          "current_view": 17745,
-          "delta_view": 374,
+          "current_view": 17750,
+          "delta_view": 379,
           "is_new_in_fav": false
         },
         {
@@ -38,8 +38,8 @@
           "bvid": "BV1nP8S6UEGP",
           "title": "【智恩涵4K直拍丨《日不落》】-8.22·TF五代「无烬少年」见面会",
           "initial_view": 26276,
-          "current_view": 26667,
-          "delta_view": 391,
+          "current_view": 26669,
+          "delta_view": 393,
           "is_new_in_fav": false
         }
       ]
@@ -49,15 +49,15 @@
       "color": "#10B981",
       "media_id": 4887426339,
       "baseline_count": 3,
-      "avg_delta_view": 241.0,
-      "total_delta_view": 723,
+      "avg_delta_view": 245.0,
+      "total_delta_view": 735,
       "videos": [
         {
           "bvid": "BV1tBhN66EGn",
           "title": "260822赵俊羽-像我一样 直拍",
           "initial_view": 3270,
-          "current_view": 3630,
-          "delta_view": 360,
+          "current_view": 3638,
+          "delta_view": 368,
           "is_new_in_fav": false
         },
         {
@@ -72,8 +72,8 @@
           "bvid": "BV1Lm8p6eEcz",
           "title": "赵俊羽Rolling in the Deep 六级位精剪",
           "initial_view": 210865,
-          "current_view": 211178,
-          "delta_view": 313,
+          "current_view": 211182,
+          "delta_view": 317,
           "is_new_in_fav": false
         }
       ]
