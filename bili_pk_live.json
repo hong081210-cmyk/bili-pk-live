@@ -1,14 +1,14 @@
 {
   "baseline_captured_at": "2026-12-31 18:07:48",
-  "update_time": "2026-12-31 21:12:33",
+  "update_time": "2026-12-31 21:13:33",
   "teams": {
     "zhi_enhan": {
       "name": "智恩涵",
       "color": "#E53935",
       "media_id": 4866929609,
       "baseline_count": 6,
-      "avg_delta_view": 42.5,
-      "total_delta_view": 255,
+      "avg_delta_view": 42.67,
+      "total_delta_view": 256,
       "videos": [
         {
           "bvid": "BV1xT2kzhEsa",
@@ -30,8 +30,8 @@
           "bvid": "BV1k58v6yETP",
           "title": "【智恩涵4K直拍丨《不怕不怕》】-TF五代「无烬少年」见面会",
           "initial_view": 20794,
-          "current_view": 20862,
-          "delta_view": 68,
+          "current_view": 20863,
+          "delta_view": 69,
           "is_new_in_fav": false
         },
         {
@@ -65,8 +65,8 @@
       "color": "#10B981",
       "media_id": 4887426339,
       "baseline_count": 3,
-      "avg_delta_view": 37.0,
-      "total_delta_view": 111,
+      "avg_delta_view": 37.33,
+      "total_delta_view": 112,
       "videos": [
         {
           "bvid": "BV1tBhN66EGn",
@@ -80,8 +80,8 @@
           "bvid": "BV1JTbF6zECA",
           "title": "赵俊羽传奇三机位直拍",
           "initial_view": 186761,
-          "current_view": 186802,
-          "delta_view": 41,
+          "current_view": 186803,
+          "delta_view": 42,
           "is_new_in_fav": false
         },
         {
