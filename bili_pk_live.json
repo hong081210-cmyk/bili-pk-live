@@ -1,45 +1,45 @@
 {
   "baseline_captured_at": "2026-12-31 23:59:11",
-  "update_time": "2027-01-01 01:49:39",
+  "update_time": "2027-01-01 01:50:39",
   "teams": {
     "zhi_enhan": {
       "name": "智恩涵",
       "color": "#E53935",
       "media_id": 4866929609,
       "baseline_count": 4,
-      "avg_delta_view": 239.75,
-      "total_delta_view": 959,
+      "avg_delta_view": 244.25,
+      "total_delta_view": 977,
       "videos": [
         {
           "bvid": "BV1k58v6yETP",
           "title": "【智恩涵4K直拍丨《不怕不怕》】-TF五代「无烬少年」见面会",
           "initial_view": 20939,
-          "current_view": 21200,
-          "delta_view": 261,
+          "current_view": 21201,
+          "delta_view": 262,
           "is_new_in_fav": false
         },
         {
           "bvid": "BV17N8i66E4z",
           "title": "【智恩涵4K直拍丨《刺》】-TF五代「无烬少年」见面会-0823",
           "initial_view": 17371,
-          "current_view": 17604,
-          "delta_view": 233,
+          "current_view": 17608,
+          "delta_view": 237,
           "is_new_in_fav": false
         },
         {
           "bvid": "BV1Bt8U6VEhH",
           "title": "【智恩涵4K直拍丨《Love Is Dangerous 》】·TF五代「无烬少年」见面会·8.22",
           "initial_view": 16742,
-          "current_view": 16968,
-          "delta_view": 226,
+          "current_view": 16975,
+          "delta_view": 233,
           "is_new_in_fav": false
         },
         {
           "bvid": "BV1nP8S6UEGP",
           "title": "【智恩涵4K直拍丨《日不落》】-8.22·TF五代「无烬少年」见面会",
           "initial_view": 26276,
-          "current_view": 26515,
-          "delta_view": 239,
+          "current_view": 26521,
+          "delta_view": 245,
           "is_new_in_fav": false
         }
       ]
@@ -49,23 +49,23 @@
       "color": "#10B981",
       "media_id": 4887426339,
       "baseline_count": 3,
-      "avg_delta_view": 150.33,
-      "total_delta_view": 451,
+      "avg_delta_view": 152.67,
+      "total_delta_view": 458,
       "videos": [
         {
           "bvid": "BV1tBhN66EGn",
           "title": "260822赵俊羽-像我一样 直拍",
           "initial_view": 3270,
-          "current_view": 3490,
-          "delta_view": 220,
+          "current_view": 3495,
+          "delta_view": 225,
           "is_new_in_fav": false
         },
         {
           "bvid": "BV1JTbF6zECA",
           "title": "赵俊羽传奇三机位直拍",
           "initial_view": 186840,
-          "current_view": 186870,
-          "delta_view": 30,
+          "current_view": 186872,
+          "delta_view": 32,
           "is_new_in_fav": false
         },
         {
