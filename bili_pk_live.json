@@ -1,14 +1,14 @@
 {
   "baseline_captured_at": "2026-12-31 23:01:16",
-  "update_time": "2027-01-01 00:03:29",
+  "update_time": "2027-01-01 00:04:02",
   "teams": {
     "zhi_enhan": {
       "name": "智恩涵",
       "color": "#E53935",
       "media_id": 4866929609,
       "baseline_count": 4,
-      "avg_delta_view": 30.5,
-      "total_delta_view": 122,
+      "avg_delta_view": 31.5,
+      "total_delta_view": 126,
       "videos": [
         {
           "bvid": "BV1k58v6yETP",
@@ -38,8 +38,8 @@
           "bvid": "BV1nP8S6UEGP",
           "title": "【智恩涵4K直拍丨《日不落》】-8.22·TF五代「无烬少年」见面会",
           "initial_view": 26246,
-          "current_view": 26283,
-          "delta_view": 37,
+          "current_view": 26287,
+          "delta_view": 41,
           "is_new_in_fav": false
         }
       ]
@@ -49,8 +49,8 @@
       "color": "#10B981",
       "media_id": 4887426339,
       "baseline_count": 3,
-      "avg_delta_view": 24.0,
-      "total_delta_view": 72,
+      "avg_delta_view": 25.0,
+      "total_delta_view": 75,
       "videos": [
         {
           "bvid": "BV1tBhN66EGn",
@@ -72,8 +72,8 @@
           "bvid": "BV1Lm8p6eEcz",
           "title": "赵俊羽Rolling in the Deep 六级位精剪",
           "initial_view": 210833,
-          "current_view": 210869,
-          "delta_view": 36,
+          "current_view": 210872,
+          "delta_view": 39,
           "is_new_in_fav": false
         }
       ]
