@@ -1,21 +1,21 @@
 {
   "baseline_captured_at": "2026-12-31 23:59:11",
-  "update_time": "2027-01-02 00:03:32",
+  "update_time": "2027-01-02 00:03:46",
   "teams": {
     "zhi_enhan": {
       "name": "智恩涵",
       "color": "#E53935",
       "media_id": 4866929609,
       "baseline_count": 4,
-      "avg_delta_view": 4326.25,
-      "total_delta_view": 17305,
+      "avg_delta_view": 4327.25,
+      "total_delta_view": 17309,
       "videos": [
         {
           "bvid": "BV1k58v6yETP",
           "title": "【智恩涵4K直拍丨《不怕不怕》】-TF五代「无烬少年」见面会",
           "initial_view": 20939,
-          "current_view": 25414,
-          "delta_view": 4475,
+          "current_view": 25418,
+          "delta_view": 4479,
           "is_new_in_fav": false
         },
         {
