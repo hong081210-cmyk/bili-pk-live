@@ -1,6 +1,6 @@
 {
   "baseline_captured_at": "2026-12-31 23:59:11",
-  "update_time": "2027-01-01 20:11:18",
+  "update_time": "2027-01-01 20:11:42",
   "teams": {
     "zhi_enhan": {
       "name": "智恩涵",
@@ -49,15 +49,15 @@
       "color": "#10B981",
       "media_id": 4887426339,
       "baseline_count": 3,
-      "avg_delta_view": 2638.67,
-      "total_delta_view": 7916,
+      "avg_delta_view": 2640.0,
+      "total_delta_view": 7920,
       "videos": [
         {
           "bvid": "BV1tBhN66EGn",
           "title": "260822赵俊羽-像我一样 直拍",
           "initial_view": 3270,
-          "current_view": 6870,
-          "delta_view": 3600,
+          "current_view": 6874,
+          "delta_view": 3604,
           "is_new_in_fav": false
         },
         {
