@@ -1,21 +1,21 @@
 {
   "baseline_captured_at": "2026-12-31 23:59:11",
-  "update_time": "2027-01-01 18:11:03",
+  "update_time": "2027-01-01 18:11:40",
   "teams": {
     "zhi_enhan": {
       "name": "智恩涵",
       "color": "#E53935",
       "media_id": 4866929609,
       "baseline_count": 4,
-      "avg_delta_view": 3244.25,
-      "total_delta_view": 12977,
+      "avg_delta_view": 3247.0,
+      "total_delta_view": 12988,
       "videos": [
         {
           "bvid": "BV1k58v6yETP",
           "title": "【智恩涵4K直拍丨《不怕不怕》】-TF五代「无烬少年」见面会",
           "initial_view": 20939,
-          "current_view": 24309,
-          "delta_view": 3370,
+          "current_view": 24314,
+          "delta_view": 3375,
           "is_new_in_fav": false
         },
         {
@@ -38,8 +38,8 @@
           "bvid": "BV1nP8S6UEGP",
           "title": "【智恩涵4K直拍丨《日不落》】-8.22·TF五代「无烬少年」见面会",
           "initial_view": 26276,
-          "current_view": 29515,
-          "delta_view": 3239,
+          "current_view": 29521,
+          "delta_view": 3245,
           "is_new_in_fav": false
         }
       ]
@@ -49,15 +49,15 @@
       "color": "#10B981",
       "media_id": 4887426339,
       "baseline_count": 3,
-      "avg_delta_view": 2315.0,
-      "total_delta_view": 6945,
+      "avg_delta_view": 2316.33,
+      "total_delta_view": 6949,
       "videos": [
         {
           "bvid": "BV1tBhN66EGn",
           "title": "260822赵俊羽-像我一样 直拍",
           "initial_view": 3270,
-          "current_view": 6449,
-          "delta_view": 3179,
+          "current_view": 6453,
+          "delta_view": 3183,
           "is_new_in_fav": false
         },
         {
