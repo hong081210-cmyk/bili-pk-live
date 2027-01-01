@@ -1,14 +1,14 @@
 {
   "baseline_captured_at": "2026-12-31 23:59:11",
-  "update_time": "2027-01-01 12:45:22",
+  "update_time": "2027-01-01 12:46:02",
   "teams": {
     "zhi_enhan": {
       "name": "智恩涵",
       "color": "#E53935",
       "media_id": 4866929609,
       "baseline_count": 4,
-      "avg_delta_view": 2005.0,
-      "total_delta_view": 8020,
+      "avg_delta_view": 2010.0,
+      "total_delta_view": 8040,
       "videos": [
         {
           "bvid": "BV1k58v6yETP",
@@ -22,24 +22,24 @@
           "bvid": "BV17N8i66E4z",
           "title": "【智恩涵4K直拍丨《刺》】-TF五代「无烬少年」见面会-0823",
           "initial_view": 17371,
-          "current_view": 19342,
-          "delta_view": 1971,
+          "current_view": 19348,
+          "delta_view": 1977,
           "is_new_in_fav": false
         },
         {
           "bvid": "BV1Bt8U6VEhH",
           "title": "【智恩涵4K直拍丨《Love Is Dangerous 》】·TF五代「无烬少年」见面会·8.22",
           "initial_view": 16742,
-          "current_view": 18722,
-          "delta_view": 1980,
+          "current_view": 18728,
+          "delta_view": 1986,
           "is_new_in_fav": false
         },
         {
           "bvid": "BV1nP8S6UEGP",
           "title": "【智恩涵4K直拍丨《日不落》】-8.22·TF五代「无烬少年」见面会",
           "initial_view": 26276,
-          "current_view": 28256,
-          "delta_view": 1980,
+          "current_view": 28264,
+          "delta_view": 1988,
           "is_new_in_fav": false
         }
       ]
@@ -49,8 +49,8 @@
       "color": "#10B981",
       "media_id": 4887426339,
       "baseline_count": 3,
-      "avg_delta_view": 1505.33,
-      "total_delta_view": 4516,
+      "avg_delta_view": 1507.33,
+      "total_delta_view": 4522,
       "videos": [
         {
           "bvid": "BV1tBhN66EGn",
@@ -72,8 +72,8 @@
           "bvid": "BV1Lm8p6eEcz",
           "title": "赵俊羽Rolling in the Deep 六级位精剪",
           "initial_view": 210865,
-          "current_view": 212906,
-          "delta_view": 2041,
+          "current_view": 212912,
+          "delta_view": 2047,
           "is_new_in_fav": false
         }
       ]
