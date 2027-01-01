@@ -1,6 +1,6 @@
 {
   "baseline_captured_at": "2026-12-31 23:59:11",
-  "update_time": "2027-01-01 11:35:47",
+  "update_time": "2027-01-01 11:36:07",
   "teams": {
     "zhi_enhan": {
       "name": "智恩涵",
@@ -49,8 +49,8 @@
       "color": "#10B981",
       "media_id": 4887426339,
       "baseline_count": 3,
-      "avg_delta_view": 1343.67,
-      "total_delta_view": 4031,
+      "avg_delta_view": 1347.0,
+      "total_delta_view": 4041,
       "videos": [
         {
           "bvid": "BV1tBhN66EGn",
@@ -64,16 +64,16 @@
           "bvid": "BV1JTbF6zECA",
           "title": "赵俊羽传奇三机位直拍",
           "initial_view": 186840,
-          "current_view": 187162,
-          "delta_view": 322,
+          "current_view": 187163,
+          "delta_view": 323,
           "is_new_in_fav": false
         },
         {
           "bvid": "BV1Lm8p6eEcz",
           "title": "赵俊羽Rolling in the Deep 六级位精剪",
           "initial_view": 210865,
-          "current_view": 212673,
-          "delta_view": 1808,
+          "current_view": 212682,
+          "delta_view": 1817,
           "is_new_in_fav": false
         }
       ]
