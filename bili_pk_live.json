@@ -1,14 +1,14 @@
 {
   "baseline_captured_at": "2026-12-31 23:59:11",
-  "update_time": "2027-01-01 16:05:24",
+  "update_time": "2027-01-01 16:06:00",
   "teams": {
     "zhi_enhan": {
       "name": "智恩涵",
       "color": "#E53935",
       "media_id": 4866929609,
       "baseline_count": 4,
-      "avg_delta_view": 2781.0,
-      "total_delta_view": 11124,
+      "avg_delta_view": 2782.5,
+      "total_delta_view": 11130,
       "videos": [
         {
           "bvid": "BV1k58v6yETP",
@@ -30,16 +30,16 @@
           "bvid": "BV1Bt8U6VEhH",
           "title": "【智恩涵4K直拍丨《Love Is Dangerous 》】·TF五代「无烬少年」见面会·8.22",
           "initial_view": 16742,
-          "current_view": 19483,
-          "delta_view": 2741,
+          "current_view": 19486,
+          "delta_view": 2744,
           "is_new_in_fav": false
         },
         {
           "bvid": "BV1nP8S6UEGP",
           "title": "【智恩涵4K直拍丨《日不落》】-8.22·TF五代「无烬少年」见面会",
           "initial_view": 26276,
-          "current_view": 29045,
-          "delta_view": 2769,
+          "current_view": 29048,
+          "delta_view": 2772,
           "is_new_in_fav": false
         }
       ]
