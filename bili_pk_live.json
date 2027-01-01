@@ -1,14 +1,14 @@
 {
   "baseline_captured_at": "2026-12-31 23:59:11",
-  "update_time": "2027-01-01 17:54:34",
+  "update_time": "2027-01-01 17:54:58",
   "teams": {
     "zhi_enhan": {
       "name": "智恩涵",
       "color": "#E53935",
       "media_id": 4866929609,
       "baseline_count": 4,
-      "avg_delta_view": 3180.75,
-      "total_delta_view": 12723,
+      "avg_delta_view": 3182.5,
+      "total_delta_view": 12730,
       "videos": [
         {
           "bvid": "BV1k58v6yETP",
@@ -38,8 +38,8 @@
           "bvid": "BV1nP8S6UEGP",
           "title": "【智恩涵4K直拍丨《日不落》】-8.22·TF五代「无烬少年」见面会",
           "initial_view": 26276,
-          "current_view": 29448,
-          "delta_view": 3172,
+          "current_view": 29455,
+          "delta_view": 3179,
           "is_new_in_fav": false
         }
       ]
