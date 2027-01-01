@@ -1,6 +1,6 @@
 {
   "baseline_captured_at": "2026-12-31 23:59:11",
-  "update_time": "2027-01-01 12:46:02",
+  "update_time": "2027-01-01 12:46:22",
   "teams": {
     "zhi_enhan": {
       "name": "智恩涵",
@@ -49,23 +49,23 @@
       "color": "#10B981",
       "media_id": 4887426339,
       "baseline_count": 3,
-      "avg_delta_view": 1507.33,
-      "total_delta_view": 4522,
+      "avg_delta_view": 1509.0,
+      "total_delta_view": 4527,
       "videos": [
         {
           "bvid": "BV1tBhN66EGn",
           "title": "260822赵俊羽-像我一样 直拍",
           "initial_view": 3270,
-          "current_view": 5383,
-          "delta_view": 2113,
+          "current_view": 5386,
+          "delta_view": 2116,
           "is_new_in_fav": false
         },
         {
           "bvid": "BV1JTbF6zECA",
           "title": "赵俊羽传奇三机位直拍",
           "initial_view": 186840,
-          "current_view": 187202,
-          "delta_view": 362,
+          "current_view": 187204,
+          "delta_view": 364,
           "is_new_in_fav": false
         },
         {
