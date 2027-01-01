@@ -1,6 +1,6 @@
 {
   "baseline_captured_at": "2026-12-31 23:59:11",
-  "update_time": "2027-01-01 19:15:01",
+  "update_time": "2027-01-01 19:15:23",
   "teams": {
     "zhi_enhan": {
       "name": "智恩涵",
@@ -49,15 +49,15 @@
       "color": "#10B981",
       "media_id": 4887426339,
       "baseline_count": 3,
-      "avg_delta_view": 2485.33,
-      "total_delta_view": 7456,
+      "avg_delta_view": 2489.0,
+      "total_delta_view": 7467,
       "videos": [
         {
           "bvid": "BV1tBhN66EGn",
           "title": "260822赵俊羽-像我一样 直拍",
           "initial_view": 3270,
-          "current_view": 6674,
-          "delta_view": 3404,
+          "current_view": 6678,
+          "delta_view": 3408,
           "is_new_in_fav": false
         },
         {
@@ -72,8 +72,8 @@
           "bvid": "BV1Lm8p6eEcz",
           "title": "赵俊羽Rolling in the Deep 六级位精剪",
           "initial_view": 210865,
-          "current_view": 214289,
-          "delta_view": 3424,
+          "current_view": 214296,
+          "delta_view": 3431,
           "is_new_in_fav": false
         }
       ]
