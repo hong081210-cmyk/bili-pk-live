@@ -1,21 +1,21 @@
 {
   "baseline_captured_at": "2026-12-31 23:59:11",
-  "update_time": "2027-01-01 15:49:55",
+  "update_time": "2027-01-01 15:50:20",
   "teams": {
     "zhi_enhan": {
       "name": "智恩涵",
       "color": "#E53935",
       "media_id": 4866929609,
       "baseline_count": 4,
-      "avg_delta_view": 2721.75,
-      "total_delta_view": 10887,
+      "avg_delta_view": 2723.25,
+      "total_delta_view": 10893,
       "videos": [
         {
           "bvid": "BV1k58v6yETP",
           "title": "【智恩涵4K直拍丨《不怕不怕》】-TF五代「无烬少年」见面会",
           "initial_view": 20939,
-          "current_view": 23763,
-          "delta_view": 2824,
+          "current_view": 23769,
+          "delta_view": 2830,
           "is_new_in_fav": false
         },
         {
@@ -49,23 +49,23 @@
       "color": "#10B981",
       "media_id": 4887426339,
       "baseline_count": 3,
-      "avg_delta_view": 1934.67,
-      "total_delta_view": 5804,
+      "avg_delta_view": 1937.33,
+      "total_delta_view": 5812,
       "videos": [
         {
           "bvid": "BV1tBhN66EGn",
           "title": "260822赵俊羽-像我一样 直拍",
           "initial_view": 3270,
-          "current_view": 5955,
-          "delta_view": 2685,
+          "current_view": 5962,
+          "delta_view": 2692,
           "is_new_in_fav": false
         },
         {
           "bvid": "BV1JTbF6zECA",
           "title": "赵俊羽传奇三机位直拍",
           "initial_view": 186840,
-          "current_view": 187304,
-          "delta_view": 464,
+          "current_view": 187305,
+          "delta_view": 465,
           "is_new_in_fav": false
         },
         {
